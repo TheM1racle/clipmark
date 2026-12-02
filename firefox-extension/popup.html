@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>ClipMark</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">ClipMark</span>
+    <button id="open-dashboard" class="btn-link" type="button">Открыть хранилище</button>
+  </header>
+
+  <main class="container">
+    <section class="tab-context">
+      <div id="tab-title" class="tab-title">Загрузка вкладки...</div>
+      <div id="tab-domain" class="tab-domain"></div>
+      <div id="protected-note" class="notice" hidden>
+        Системная страница браузера: мини-кнопка на странице ограничена MV3, но вы можете создать заметку и вставить скриншот здесь.
+      </div>
+    </section>
+
+    <section class="composer">
+      <textarea id="note-text" rows="3" placeholder="Введите заметку или нажмите Ctrl+V, чтобы прикрепить скриншот..."></textarea>
+      <div id="pending-shots" class="shots-row" hidden></div>
+      <div class="composer-bar">
+        <span class="hint">Ctrl+V — вставить скриншот (WebP)</span>
+        <button id="save-note" class="btn-primary" type="button">Сохранить</button>
+      </div>
+    </section>
+
+    <section class="recent">
+      <div class="section-head">
+        <span>Последние заметки</span>
+        <span id="notes-count" class="mono">0</span>
+      </div>
+      <div id="recent-list" class="recent-list"></div>
+    </section>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

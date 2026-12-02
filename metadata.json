@@ -1,0 +1,6 @@
+{
+  "name": "ClipMark",
+  "description": "Кроссбраузерное расширение для заметок и скриншотов (Chrome и Firefox MV3) с локальным хранением в IndexedDB, сжатием в WebP и экспортом в JSON и Markdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

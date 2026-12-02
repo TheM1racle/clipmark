@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipMark — Хранилище заметок</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">ClipMark</div>
+      <nav class="nav">
+        <button class="nav-btn active" data-filter="all" type="button">Все заметки <span id="count-all" class="mono">0</span></button>
+        <button class="nav-btn" data-filter="screenshots" type="button">Со скриншотами <span id="count-shots" class="mono">0</span></button>
+        <button class="nav-btn" data-filter="favorites" type="button">Избранное <span id="count-fav" class="mono">0</span></button>
+      </nav>
+      <div class="domains-title">Сайты-источники</div>
+      <div id="domains-list" class="domains-list"></div>
+    </aside>
+
+    <div class="workspace">
+      <header class="header">
+        <input id="search-input" class="search" type="search" placeholder="Поиск по тексту, комментарию или сайту..." />
+        <div class="header-actions">
+          <button id="export-md" class="btn-secondary" type="button">Экспорт Markdown</button>
+          <button id="export-json" class="btn-primary" type="button">Экспорт JSON</button>
+        </div>
+      </header>
+
+      <div class="split">
+        <section id="notes-list" class="notes-list"></section>
+        <section id="detail-pane" class="detail-pane">
+          <div class="empty-detail">Выберите заметку слева или выделите текст на любом сайте.</div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
